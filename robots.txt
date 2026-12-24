@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iratipodcast.github.io/sitemap.xml
